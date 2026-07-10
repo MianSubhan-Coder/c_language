@@ -26,4 +26,3 @@ To build and run these implementations locally, you require a standard C compila
 Verify your local installation:
 ```bash
 gcc --version
-gcc
